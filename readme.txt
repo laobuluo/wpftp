@@ -1,7 +1,7 @@
 === WPFTP ===
 
 Contributors: laobuluo
-Donate link: https://www.lezaiyun.com/donate/
+Donate link: https://www.laojiang.me/donate/
 Tags:WordPress对象存储,WordPress加速,WordPress FTP空间, FTP空间存储,自建云存储
 Requires at least: 4.5.0
 Tested up to: 6.8.1
@@ -19,13 +19,13 @@ WordPress FTP（简称:WPFTP），基于自建FTP空间存储与WordPress实现�
 * 1、下载和激活【WPFTP】插件后，配置FTP空间账户信息。
 * 2、可以选择只存储到FTP空间、也可以本地网站也同时备份。
 * 3、对于FTP空间，我们可以服务器配置WEB空间，也可以使用虚拟主机空间。
-* 插件更多详细介绍和安装：[https://www.lezaiyun.com/799.html](https://www.lezaiyun.com/799.html)
+* 插件更多详细介绍和安装：[https://www.laojiang.me/5997.html](https://www.laojiang.me/5997.html)
 
 ## 网站支持
 
 * [主机评价网](https://www.zhujipingjia.com/ "主机评价网")
 
-* [乐在云工作室](https://www.lezaiyun.com/ "乐在云工作室")
+* [乐在云](https://www.lezaiyun.com/ "乐在云")
 
 * 欢迎加入插件和站长微信公众号：老蒋朋友圈（公众号）
 

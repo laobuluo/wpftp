@@ -1,7 +1,7 @@
 <?php
 /**
 * Plugin Name: WPFTP（自建FTP空间对象存储）
-* Plugin URI: https://www.lezaiyun.com/799.html
+* Plugin URI: https://www.laojiang.me/5997.html
 * Description: WordPress同步附件内容远程至自建FTP空间存储中，实现网站数据与静态资源分离，提高网站加载速度。公众号：老蒋朋友圈。
 * Version: 5.2
 * Requires at least: 5.0

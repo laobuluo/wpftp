@@ -119,7 +119,7 @@ function wpftp_setting_page()
     </style>
     <div class="wrap">
         <h1>WPFTP设置</h1>
-        <p>设置自定义FTP空间的信息。<a href="https://www.lezaiyun.com/799.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>
+        <p>设置自定义FTP空间的信息。<a href="https://www.laojiang.me/5997.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>
         <form method="post" action="<?php echo esc_url(admin_url('admin.php?page=wpftp-settings')); ?>">
             <?php wp_nonce_field('wpftp_settings'); ?>
             <table class="form-table">
@@ -196,7 +196,7 @@ function wpftp_setting_page()
                 <li>- 将本地wp-content目录中的文件对应时间目录上传至FTP存储空间</li>
                 <li>- 在数据库中替换静态文件路径</li>
             </ul>
-            <p>4. 详细使用教程请访问：<a href="https://www.lezaiyun.com/799.html" target="_blank">插件主页</a></p>
+            <p>4. 详细使用教程请访问：<a href="https://www.laojiang.me/5997.html" target="_blank">插件主页</a></p>
         </div>
     </div>
 
